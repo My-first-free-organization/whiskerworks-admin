@@ -1,4 +1,4 @@
 # Changelog
 
-## Sprint 190
-- admin: maintenance and dependency updates (2026-12-18 07:22)
+## Sprint 191
+- admin: maintenance and dependency updates (2026-12-18 09:26)
